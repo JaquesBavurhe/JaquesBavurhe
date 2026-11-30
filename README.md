@@ -1,16 +1,13 @@
-## Hi there 👋
+![Jacques Profile Banner](https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:6A5ACD&height=220&section=header&text=JACQUES%20BAVURE&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=FULL-STACK%20SOFTWARE%20DEVELOPER&descSize=16&descAlignY=58&descColor=cbd5e1)
 
-<!--
-**JaquesBavurhe/JaquesBavurhe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```yaml
+name: Jaques Bavurhe
+located_in: Kampala, Uganda
+currently_building: 
+daily_drivers: Java • React • Spring • SQL
+site: jaquesbavurhe.github.io
+```
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://suubi-joshua.github.io" target="_blank"><strong>↗ suubi-joshua.github.io</strong></a>
+</p>
