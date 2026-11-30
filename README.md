@@ -9,5 +9,5 @@ site: jaquesbavurhe.github.io
 ```
 
 <p align="center">
-  <a href="https://suubi-joshua.github.io" target="_blank"><strong>↗ suubi-joshua.github.io</strong></a>
+  <a href="https://suubi-joshua.github.io" target="_blank"><strong>↗ dev-jaques.pantheonsite.io</strong></a>
 </p>
