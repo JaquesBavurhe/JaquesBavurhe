@@ -1,4 +1,4 @@
-![Jacques Profile Banner](https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:6A5ACD&height=220&section=header&text=JACQUES%20BAVURE&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=FULL-STACK%20SOFTWARE%20DEVELOPER&descSize=16&descAlignY=58&descColor=cbd5e1)
+![Jaques Profile Banner](https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:6A5ACD&height=220&section=header&text=JAQUES%20BAVURHE&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=FULL-STACK%20SOFTWARE%20DEVELOPER&descSize=16&descAlignY=58&descColor=cbd5e1)
 
 ```yaml
 name: Jaques Bavurhe
